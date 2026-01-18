@@ -13,5 +13,6 @@ Firmen Lookup MCP - Quantifizierung
 Benedikt:
 Drafts Prompten, Kontext , RAG evtl.
 
-nächtes Meeting 10.01.2026 16:00
+Studi Meet-Up 03.02.2026 15:30
+nächtes Meeting 10.02.2026 16:00
 Agent Talkt 25.02.2026 Nachmittag
